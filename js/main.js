@@ -4,13 +4,13 @@
 
   /* ---------------- Data ---------------- */
   const products = [
-    { t: 'Aurelia Column', d: 'Sculpted cape-back midi', p: '7,898', img: 'prod-4', tag: 'New' },
-    { t: 'Rosé Bardot Set', d: 'Satin off-shoulder co-ord', p: '8,450', img: 'prod-1' },
-    { t: 'Celeste Ruffle', d: 'Satin shirt & ruffle skort', p: '6,990', img: 'prod-2', tag: 'Limited' },
-    { t: 'Blush Sheath', d: 'Boat-neck crepe dress', p: '5,750', img: 'prod-3' },
-    { t: 'Noir Denim Zip', d: 'Tailored denim dress', p: '6,250', img: 'cat-denim', alt: 'acc-2' },
-    { t: 'Scarlet Corset', d: 'Hand-crochet lace bustier', p: '9,890', img: 'cat-lace', alt: 'acc-1', tag: 'Bestseller' },
-    { t: 'Rosa Drape', d: 'Jersey gown, gold brooch', p: '10,450', img: 'cat-drape', alt: 'acc-3' },
+    { t: 'Rosé Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-pink', alt: 'pp-green', tag: 'New' },
+    { t: 'Émeraude Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-green', alt: 'pp-pink' },
+    { t: 'Rosé Keyhole', d: 'Blush colourway', p: '7,898', img: 'pp-pink', alt: 'pp-green', tag: 'Limited' },
+    { t: 'Émeraude Keyhole', d: 'Forest colourway', p: '7,898', img: 'pp-green', alt: 'pp-pink' },
+    { t: 'Rosé Keyhole', d: 'Hand-beaded florals', p: '7,898', img: 'pp-pink', alt: 'pp-green' },
+    { t: 'Émeraude Keyhole', d: 'Hand-beaded florals', p: '7,898', img: 'pp-green', alt: 'pp-pink', tag: 'Bestseller' },
+    { t: 'Rosé Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-pink', alt: 'pp-green' },
   ];
 
   const categories = [
@@ -21,9 +21,9 @@
   ];
 
   const columns = [
-    ['ed-sheer', 'prod-4', 'ed-ruffle', 'ed-arcade', 'prod-3'],
-    ['cat-drape', 'ed-whitedress', 'prod-1', 'ed-monochrome', 'ed-leather'],
-    ['prod-2', 'ed-blush', 'ed-hat', 'ed-allwhite', 'ed-lace'],
+    ['pp-pink', 'pp-green', 'pp-pink', 'pp-green', 'pp-pink'],
+    ['pp-green', 'pp-pink', 'pp-green', 'pp-pink', 'pp-green'],
+    ['pp-pink', 'pp-green', 'pp-pink', 'pp-green', 'pp-pink'],
   ];
 
   const edits = {

@@ -546,3 +546,37 @@ body.menu-open .drawer { transform: none; }
 .muses__title em { text-transform: uppercase; letter-spacing: .04em; }
 .edit { background: linear-gradient(to bottom, var(--white) 0, var(--white) 52%, var(--noir) 52%); }
 @media (max-width: 600px) { .edit { background: linear-gradient(to bottom, var(--white) 0, var(--white) 40%, var(--noir) 40%); } }
+
+/* ================= Brand photography (blush edition) ================= */
+/* hero photo: no mirror, legibility fade toward the bottom-right copy */
+.hero__media img { object-position: center 35%; transform: scale(1.06); animation: heroInPink 2.4s var(--ease) forwards; }
+@keyframes heroInPink { to { transform: scale(1); } }
+.hero__media::after { background:
+    linear-gradient(0deg, rgba(10,10,10,.62) 0%, rgba(10,10,10,0) 48%),
+    linear-gradient(270deg, rgba(10,10,10,.5) 0%, rgba(10,10,10,0) 55%),
+    linear-gradient(180deg, rgba(10,10,10,.35) 0%, rgba(10,10,10,0) 22%); }
+
+/* feature: velvet-sofa photo, copy on the left in white */
+.feature { background: var(--noir); color: var(--white); justify-content: flex-start; }
+.feature__media { inset: -8% 0; width: 100%; }
+.feature__media img { object-position: 62% center; }
+.feature::after { content: ""; position: absolute; inset: 0; z-index: 0;
+  background: linear-gradient(90deg, rgba(10,10,10,.82) 0%, rgba(10,10,10,.55) 34%, rgba(10,10,10,0) 62%); }
+.feature__content { align-items: flex-start; text-align: left; margin: 0; max-width: 600px; }
+.feature__content .eyebrow { color: var(--blush); }
+.feature__content p.lead { color: rgba(255,255,255,.8); margin: 0; }
+
+/* duo: photos with copy anchored bottom-left, smaller type */
+.duo__tile--img { place-items: end start; text-align: left; color: var(--white); aspect-ratio: 1 / 1; }
+.duo__tile--img img { object-position: center 20%; }
+.duo__tile--img::after { background: linear-gradient(0deg, rgba(10,10,10,.7) 0%, rgba(10,10,10,.15) 45%, rgba(10,10,10,0) 70%); }
+.duo__tile--img:hover::after { background: linear-gradient(0deg, rgba(10,10,10,.8) 0%, rgba(10,10,10,.2) 50%, rgba(10,10,10,0) 75%); }
+.duo__tile--img .duo__label { align-items: flex-start; gap: 8px; padding: clamp(20px, 2.6vw, 40px); }
+.duo__tile--img .duo__label .display { font-size: clamp(24px, 2.4vw, 38px); }
+.duo__tile--img .duo__label .eyebrow { font-size: 10px; color: var(--blush); opacity: 1; }
+.duo__tile--img .duo__label .link { margin-top: 6px; border-color: var(--white); }
+@media (max-width: 860px) {
+  .feature::after { background: linear-gradient(0deg, rgba(10,10,10,.88) 10%, rgba(10,10,10,.25) 65%); }
+  .feature__media img { object-position: 65% center; }
+  .hero__media img { object-position: 38% center; }
+}
