@@ -4,13 +4,13 @@
 
   /* ---------------- Data ---------------- */
   const products = [
-    { t: 'Rosé Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-pink', alt: 'pp-green', tag: 'New' },
+    { t: 'Rosé Column', d: 'Corseted lace maxi', p: '12,900', img: 'pp1-pink', alt: 'pp1-green', tag: 'New' },
     { t: 'Émeraude Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-green', alt: 'pp-pink' },
-    { t: 'Rosé Keyhole', d: 'Blush colourway', p: '7,898', img: 'pp-pink', alt: 'pp-green', tag: 'Limited' },
-    { t: 'Émeraude Keyhole', d: 'Forest colourway', p: '7,898', img: 'pp-green', alt: 'pp-pink' },
-    { t: 'Rosé Keyhole', d: 'Hand-beaded florals', p: '7,898', img: 'pp-pink', alt: 'pp-green' },
-    { t: 'Émeraude Keyhole', d: 'Hand-beaded florals', p: '7,898', img: 'pp-green', alt: 'pp-pink', tag: 'Bestseller' },
-    { t: 'Rosé Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-pink', alt: 'pp-green' },
+    { t: 'Émeraude Column', d: 'Corseted lace maxi', p: '12,900', img: 'pp1-green', alt: 'pp1-pink' },
+    { t: 'Rosé Keyhole', d: 'Embellished lace mini', p: '7,898', img: 'pp-pink', alt: 'pp-green', tag: 'Limited' },
+    { t: 'Rosé Column', d: 'Blush colourway', p: '12,900', img: 'pp1-pink', alt: 'pp1-green' },
+    { t: 'Émeraude Keyhole', d: 'Forest colourway', p: '7,898', img: 'pp-green', alt: 'pp-pink', tag: 'Bestseller' },
+    { t: 'Émeraude Column', d: 'Forest colourway', p: '12,900', img: 'pp1-green', alt: 'pp1-pink' },
   ];
 
   const categories = [
@@ -21,17 +21,17 @@
   ];
 
   const columns = [
-    ['pp-pink', 'pp-green', 'pp-pink', 'pp-green', 'pp-pink'],
-    ['pp-green', 'pp-pink', 'pp-green', 'pp-pink', 'pp-green'],
-    ['pp-pink', 'pp-green', 'pp-pink', 'pp-green', 'pp-pink'],
+    ['pp1-pink', 'pp-green', 'pp1-green', 'pp-pink', 'pp1-pink'],
+    ['pp-pink', 'pp1-green', 'pp-green', 'pp1-pink', 'pp-pink'],
+    ['pp1-green', 'pp-pink', 'pp1-pink', 'pp-green', 'pp1-green'],
   ];
 
   const edits = {
-    Evening:  [['ed-lace','Midnight Lace'],['cat-drape','Rosa Drape'],['ed-plum','Mira Bardot'],['ed-sheer','Nocturne']],
-    Cocktail: [['prod-3','Blush Sheath'],['ed-sequin','Ruby Sequin'],['cat-lace','Scarlet Corset'],['ed-leather','Noir Leather']],
-    Bridal:   [['prod-4','Aurelia Column'],['ed-ivory','Blanc Suit'],['ed-whitedress','Blanche'],['prod-2','Celeste Ruffle']],
-    Resort:   [['ed-silk','Ivory Silk'],['ed-peach','Pêche Maxi'],['ed-ruffle','Rosé Ruffle'],['ed-allwhite','Cloud Set']],
-    Festive:  [['ed-red','Valentina'],['prod-1','Rosé Bardot'],['ed-monochrome','Ivory Bow'],['ed-blush','Blush Satin']],
+    Evening:  [['pp1-pink','Rosé Lace Column'],['pp-green','Émeraude Keyhole'],['pp1-green','Émeraude Column'],['pp-pink','Rosé Keyhole']],
+    Cocktail: [['pp-pink','Rosé Keyhole'],['pp1-green','Émeraude Column'],['pp-green','Émeraude Keyhole'],['pp1-pink','Rosé Lace Column']],
+    Bridal:   [['pp1-pink','Rosé Lace Column'],['pp-pink','Rosé Keyhole'],['pp1-green','Émeraude Column'],['pp-green','Émeraude Keyhole']],
+    Resort:   [['pp-green','Émeraude Keyhole'],['pp1-pink','Rosé Lace Column'],['pp-pink','Rosé Keyhole'],['pp1-green','Émeraude Column']],
+    Festive:  [['pp1-green','Émeraude Column'],['pp-pink','Rosé Keyhole'],['pp1-pink','Rosé Lace Column'],['pp-green','Émeraude Keyhole']],
   };
 
   /* ---------------- Header state ---------------- */
